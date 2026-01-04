@@ -1,0 +1,23 @@
+<div class="app-container">
+    <header>Support Bot</header>
+    <div style="font-size: 0.7rem; text-align: center; padding: 5px; background: #eee;">Logged in as: user@email.com</div>
+    <div class="content" id="message-list" style="display:flex; flex-direction:column;">
+        <div style="text-align:left; margin:10px 0;">
+            <span style="display:inline-block; padding:10px; border-radius:10px; background:#e2e8f0;">Hello! How can I help you today?</span>
+        </div>
+    </div>
+    <div style="padding: 10px; background: white; border-top: 1px solid var(--border); margin-bottom: 70px;">
+        <form id="chat-form" style="display:flex; gap:10px;">
+            <input type="text" id="chat-input" placeholder="Type a message..." style="margin-bottom:0;">
+            <button class="btn" style="width: 60px;">Send</button>
+        </form>
+    </div>
+    <nav>
+        <a href="index.html"><span>🏠</span>Home</a>
+        <a href="tickets.html"><span>🎟️</span>Tickets</a>
+        <a href="bot.html" class="active"><span>🤖</span>Bot</a>
+        <a href="admin.html"><span>👤</span>Admin</a>
+    </nav>
+</div>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js"></script>
